@@ -1,0 +1,25 @@
+program INSS;
+
+uses
+  Forms,
+  frmmain in 'frmmain.pas' {frminicial},
+  inssdb in 'inssdb.pas' {idb: TDataModule},
+  cond in 'cond.pas' {frmcond},
+  frmgg in 'frmgg.pas' {frmgerar},
+  frmff in 'frmff.pas' {frmfo},
+  relguia in 'relguia.pas' {rguia: TQuickRep},
+  prinrel in 'prinrel.pas' {Form1};
+
+{$R *.RES}
+
+begin
+  Application.Initialize;
+  Application.CreateForm(Tfrminicial, frminicial);
+  Application.CreateForm(Tidb, idb);
+  Application.CreateForm(Tfrmcond, frmcond);
+  Application.CreateForm(Tfrmgerar, frmgerar);
+  Application.CreateForm(Tfrmfo, frmfo);
+  Application.CreateForm(Trguia, rguia);
+  Application.CreateForm(TForm1, Form1);
+  Application.Run;
+end.
